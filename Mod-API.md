@@ -94,6 +94,51 @@ hook('SummonPhase', god);
 ## getInstalledMods()
 returns an array of mods that are installed
 
+# Events
+
+## onToggle(toggled)
+
+fires when the script is toggled in the scripts tab
+
+example
+```js
+window.onToggle = (toggled) => {
+    print("toggled")
+}
+```
+
+## update()
+
+fires every frame
+
+```js
+window.update = () => {
+    print("new frame")
+}
+```
+
+onPhasePush(phase)
+
+fires when a new phase gets pushed, similar to using hook on a specific phase
+
+```js
+window.onPhasePush = (phase) => {
+    print(phase)
+}
+```
+
+cleanup
+
+fires when the script is being reloaded or deleted
+
+```js
+// rest of the script
+window.cleanup = () => {
+    StarterSelectUiHandler.getValueLimit = oldGetValueLimit;
+    StarterSelectUiHandler.tryUpdateValue = oldTryUpdateValue;
+};
+```
+
 # Other stuff in the sandbox
 
 ## toggled
