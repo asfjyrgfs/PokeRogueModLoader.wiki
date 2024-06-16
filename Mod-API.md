@@ -55,13 +55,12 @@ used to add a window that the user can look at using ImGui
 default window flags: 
 ```
 {
-    open: false,
-    persistentOpen: true,
-    hidden: false,
-    noClose: false,
+    open: false, // put it to true if you want it to be open on launch
+    persistentOpen: true, // if you want it stay open on reload
+    hidden: false, // if you want to hide it from the windows list
+    noClose: false, // if you want it to not be closable with a x button in the title bar of the window
     initialWidth: 500,
     initialHeight: 440,
-    scriptId: 0,
 }
 ```
 
@@ -105,11 +104,11 @@ if(toggled){/*do something here*/}
 
 ## data
 data that all scripts in your mod share
-refer to the data api
+refer to the [data api](https://github.com/MikeyTheA/PokeRogueModLoader/wiki/Data-API)
 
 ## globalData
 data that all mods share
-refer to the data api
+refer to the [data api](https://github.com/MikeyTheA/PokeRogueModLoader/wiki/Data-API)
 
 ## ImGui
 use the ImGui keyword to access ImGui specific functions and values such as ImGui.Text('Text')
